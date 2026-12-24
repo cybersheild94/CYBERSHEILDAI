@@ -1,0 +1,12 @@
+{
+  "app_name": "CYBER SHIELD AI",
+  "subtitle": "Phishing URL Detection and Threat Intelligence Platform",
+  "bootstrap_admin": {
+    "username": "admin",
+    "password": "ChangeMe@123"
+  },
+  "risk_thresholds": {
+    "review": 30,
+    "high": 65
+  }
+}
