@@ -1,0 +1,47 @@
+{% extends 'base.html' %}{% block content %}
+<section class="dual-auth">
+  <div class="auth-intro">
+    <div class="eyebrow"><i></i> CYBERSHIELD AI / SECURE ACCESS</div>
+    <h1>One shield.<br><em>Two portals.</em></h1>
+    <p>Choose your secure workspace. Each portal is designed around the access and tools you need.</p>
+    <div class="auth-orbit" aria-hidden="true">
+      <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+      <span class="orbit-core">⌁</span><span class="orbit-dot"></span>
+    </div>
+    <div class="auth-footnote"><span class="pulse-dot"></span> ENCRYPTED SESSION • ROLE-BASED ACCESS</div>
+  </div>
+
+  <div class="auth-content">
+    <div class="portal-heading">
+      <div class="eyebrow">IDENTITY / ACCESS CONTROL</div>
+      <h2>Welcome <em>back.</em></h2>
+      <p class="muted">Select a portal to continue to sign in.</p>
+    </div>
+
+    <div class="portal-switch" role="tablist" aria-label="Choose login portal">
+      <button type="button" class="portal-option active" data-role="user" role="tab" aria-selected="true">
+        <span class="portal-icon">◉</span><span><b>User login</b><small>Scan URLs & view history</small></span><span class="portal-arrow">↗</span>
+      </button>
+      <button type="button" class="portal-option" data-role="admin" role="tab" aria-selected="false">
+        <span class="portal-icon admin-icon">⬡</span><span><b>Admin login</b><small>Manage & monitor platform</small></span><span class="portal-arrow">↗</span>
+      </button>
+    </div>
+
+    <form class="panel auth-form dual-auth-form" method="post" id="dualLoginForm">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <input type="hidden" name="login_role" id="loginRole" value="user">
+      <div class="form-kicker" id="formKicker">USER PORTAL • CS / 01</div>
+      <h3 id="formTitle">Sign in to your account</h3>
+      <label>Username
+        <input name="username" autocomplete="username" required placeholder="Enter your username">
+      </label>
+      <label>Password
+        <input type="password" name="password" autocomplete="current-password" required placeholder="Enter your password">
+      </label>
+      <button class="btn btn-primary full auth-submit" type="submit"><span id="submitLabel">Enter user console</span><b>→</b></button>
+      <p class="muted register-hint" id="registerHint">New to CyberShield? <a href="/register">Create a user account</a></p>
+      <p class="auth-security"><span class="pulse-dot"></span> Your credentials are submitted over this secure session.</p>
+    </form>
+  </div>
+</section>
+{% endblock %}
