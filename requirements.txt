@@ -10,3 +10,4 @@ ucimlrepo>=0.0.7
 matplotlib>=3.8,<4.0
 python-docx>=1.1,<2.0
 gunicorn
+ucimlrepo
